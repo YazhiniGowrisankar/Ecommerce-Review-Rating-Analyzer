@@ -1,0 +1,19 @@
+/* Center the star rating container */
+.star-rating {
+  display: flex;
+  justify-content: center; /* Center the stars horizontally */
+  align-items: center; /* Center the stars vertically */
+  margin: 20px 0; /* Add margin around the star rating */
+}
+
+/* Style for each star */
+.star {
+  cursor: pointer;
+  transition: color 200ms, transform 200ms;
+  margin: 0 5px; /* Space out the stars slightly */
+}
+
+/* On hover, scale the stars slightly for a better effect */
+.star:hover {
+  transform: scale(1.2);
+}

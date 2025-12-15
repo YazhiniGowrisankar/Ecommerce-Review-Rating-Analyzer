@@ -1,0 +1,129 @@
+/* BookDetail.css */
+
+/* Style for the book detail container */
+.book-detail-page {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Style for the book detail section */
+.book-detail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Style for the book image */
+.book-detail-image {
+    width: 250px; /* Adjust the image size */
+    height: auto;
+    margin-bottom: 20px; /* Add space below the image */
+}
+
+/* Style for the book details */
+.book-detail h2 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.book-detail p {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+/* Style for the "Order This Book" button */
+.book-detail button {
+    padding: 12px 25px;
+    background-color: #4CAF50; /* Green color */
+    color: white;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Button hover effect */
+.book-detail button:hover {
+    background-color: #45a049;
+}
+
+.book-detail-page {
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    height: 100vh; /* Full height */
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+.book-detail-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Ensures all child elements are centered */
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 420px; /* Set max width */
+    width: 80%;
+    height:auto;
+}
+
+.book-detail-image {
+    width: 60%; /* Adjust image size */
+    max-width: 300px;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Shorten the review button */
+.review-btn {
+    padding: 12px 25px; /* Reduce padding */
+    background-color: #007bff; /* Blue color */
+    color: white;
+    font-size: 16px; /* Slightly smaller font */
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px; /* Slightly smaller rounded corners */
+    margin-top: 15px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.review-btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.03);
+}
+
+.feedback-section textarea {
+    width: 80%;
+    min-height: 10px;
+    padding: 10px;
+    font-size: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: vertical; /* Allow vertical resizing */
+}
+
+/* Style for the star rating */
+.star {
+    font-size: 1.5rem;
+    color: #ccc; /* Default gray color */
+    cursor: pointer;
+    transition: color 0.3s ease-in-out, transform 0.2s ease;
+}
+
+.star.filled {
+    color: gold; /* Change color when clicked */
+}
+
+.star:hover {
+    transform: scale(1.2);
+}
+
